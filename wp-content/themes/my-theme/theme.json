@@ -1,0 +1,16 @@
+{
+    "version": 2,
+    "settings": {
+        "appearanceTools": true,
+        "layout": {
+            "contentSize": "800px",
+            "wideSize": "1200px"
+        },
+        "color": {
+            "palette": [
+                { "slug": "primary", "color": "#1e3a8a", "name": "Primary Blue" },
+                { "slug": "secondary", "color": "#10b981", "name": "Secondary Green" }
+            ]
+        }
+    }
+}

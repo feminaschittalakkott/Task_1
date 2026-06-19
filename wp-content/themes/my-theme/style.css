@@ -1,0 +1,38 @@
+/*
+Theme Name: My Theme
+Author: My Theme
+Version: 1.0.0
+Text Domain: my-theme
+*/
+
+body {
+    font-family: system-ui, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h2 {
+    font-size: 24px;
+    font-weight: 600;
+}
+.nav {
+    background-color: #004750;
+}
+.section-title {
+    color: #004851;
+}
+.backlink, .main-title {
+    color: #00b2bc;
+}
+.backlink:hover {
+    color: white;
+}
+.cat-span {
+    background-color: #00b2bc;
+}
+.card-header, .learn-more {
+    color:#00b2bc
+}
+footer {
+    background-color: #000;
+}
