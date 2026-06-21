@@ -19,7 +19,7 @@
 
     <?php while (have_posts()) : the_post(); ?>
 
-        <!-- Two-Column Hero: dark text column + full-bleed image column -->
+        <!-- Main Section -->
         <section class="lg:grid lg:grid-cols-2 lg:min-h-[85vh] bg-gray-900">
 
             <!-- Left Column: Breadcrumb, Title, Excerpt -->
@@ -33,7 +33,7 @@
                     </a>
                 </div>
 
-                <!-- Category Badges -->
+                <!-- Category -->
                 <div class="flex flex-wrap gap-2 mb-4">
                     <?php
                     $categories = get_the_terms(get_the_ID(), 'treatment_category');
@@ -45,12 +45,12 @@
                     ?>
                 </div>
 
-                <!-- Page Title -->
+                <!-- Title -->
                 <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white main-title mb-6">
                     <?php the_title(); ?>
                 </h1>
 
-                <!-- Short Description Highlight Area -->
+                <!-- Short Description -->
                 <?php if (has_excerpt()) : ?>
                     <div class="text-lg lg:text-xl text-gray-300 leading-relaxed max-w-xl">
                         <?php the_excerpt(); ?>
@@ -59,7 +59,7 @@
 
             </div>
 
-            <!-- Right Column: Full-bleed Featured Image -->
+            <!-- Image Section -->
             <?php if (has_post_thumbnail()) : ?>
                 <div class="relative min-h-[40vh] lg:min-h-full overflow-hidden">
                     <?php the_post_thumbnail('full', [
@@ -71,7 +71,7 @@
 
         </section>
 
-        <!-- Rich Content Block Base Loop Layout -->
+        <!-- Content Section -->
         <article class="mx-auto px-4 sm:px-6 lg:px-8 py-16">
             <div class="prose prose-blue lg:prose-xl max-w-none text-gray-600 leading-8 space-y-6">
                 <?php the_content(); ?>
